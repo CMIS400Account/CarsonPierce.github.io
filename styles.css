@@ -1,69 +1,169 @@
+
 @charset "utf-8";
+
 /*
-   Sample start files #2 is a 2-column fixed layout provided in CMIS 410
-   For educational purposes only
-  Name:
-	Date:
+    Final Project CMIS 410
+    Author: Carson Pierce
+    Date: 12/12/26
 */
 
-*	{ padding: 0; 
-		margin: 0;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-
-body { font-size: 1.1em; 
-		font-family: Arial, Helvetica, sans-serif; 
-		background-color: gray;
+body {
+    font-size: 1.1em;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5efe3;
+    color: #29221c;
 }
 
-
-#container { width: 930px; 
-				border-width: 1px; 
-				margin: 0 auto; 
-				background-color: #2196f3;
+#container {
+    width: 930px;
+    margin: 0 auto;
 }
 
-
-#header { width: 910px; 
-			margin: 0 0 10px 0; 
-			padding: 10px; 
-			background-color: #2196f3; 
-			height: 220px;
+header {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    padding: 20px;
+    text-align: center;
+    background-color: #111111;
+    border: 2px solid #c5a059;
+    border-radius: 15px;
 }
 
-#header img {
-	padding-left: 170px;
+header img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
 }
 
-#navbar { width: 910px; 
-			margin: 0 0 10px 0; 
-			padding: 10px; 
-			background-color: silver; 
-			height: 25px;
+#wrapper {
+    width: 100%;
+    background-color: #fffaf0;
+    border: 2px solid #c5a059;
+    border-radius: 15px;
+    margin-bottom: 20px;
 }
 
-
-#sidebar { width: 200px; 
-			margin: 0 10px 10px 0; 
-			padding: 10px; 
-			background-color: #00f3ff; 
-			float: left; 
-			height: 400px;
+nav {
+    width: 23%;
+    padding: 25px 10px;
+    float: left;
+    text-align: center;
 }
 
-
-#main { width: 680px; 
-		margin: 0 0 10px 0; 
-		padding: 10px; 
-		background-color: #9bdce2;
-		float: right; 
-		height: 400px;
+nav ul {
+    font-weight: bold;
+    list-style: none;
 }
 
+nav ul li a {
+    padding: 12px;
+    color: #29221c;
+    text-decoration: none;
+    display: block;
+}
 
-#footer { width: 910px; 
-			padding: 10px; 
-			background-color: #2196f3;; 
-			clear: both; 
-			height: 75px;
+nav ul li a:hover {
+    background-color: #c5a059;
+    border-radius: 8px;
+    color: #111111;
+}
+
+#main {
+    width: 54%;
+    padding: 25px;
+    float: left;
+    border-left: 2px solid #c5a059;
+    border-right: 2px solid #c5a059;
+}
+
+#main p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+aside {
+    width: 23%;
+    padding: 20px 10px;
+    float: right;
+}
+
+aside p {
+    font-size: 0.85em;
+    line-height: 1.8;
+}
+
+h1 {
+    font-size: 1.8em;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+h2 {
+    font-size: 1.4em;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+h3 {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #111111;
+    clear: both;
+    color: #f5efe3;
+    text-align: center;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+footer p {
+    line-height: 1.8;
+}
+
+footer a {
+    color: #c5a059;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+header img {
+    max-width: 300px;
+    height: auto;
+}
+
+#main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+#main th {
+    background-color: #111111;
+    color: #c5a059;
+    padding: 10px;
+    text-align: left;
+}
+
+#main td {
+    padding: 10px;
+    border-bottom: 1px solid #c5a059;
+}
+
+#main td:last-child {
+    text-align: right;
 }
