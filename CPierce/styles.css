@@ -145,3 +145,25 @@ header img {
     max-width: 300px;
     height: auto;
 }
+
+#main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+#main th {
+    background-color: #111111;
+    color: #c5a059;
+    padding: 10px;
+    text-align: left;
+}
+
+#main td {
+    padding: 10px;
+    border-bottom: 1px solid #c5a059;
+}
+
+#main td:last-child {
+    text-align: right;
+}
